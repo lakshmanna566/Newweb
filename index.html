@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ALFOX.AI | Certificate Verification</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-texture"></div>
+    <div class="orb orb-left"></div>
+    <div class="orb orb-right"></div>
+
+    <header class="site-header">
+      <h1 class="logo" aria-label="ALFOX.AI">ALFOX.<span>AI</span></h1>
+      <button class="btn ghost" type="button">Get Quote</button>
+    </header>
+
+    <main class="main-shell">
+      <section class="glass-panel highlight">
+        <div class="panel-header">
+          <p class="eyebrow">FUTURE-READY VERIFICATION</p>
+          <h2>Validate premium credentials issued by ALFOX.AI</h2>
+          <p class="description">
+            Enter a certificate ID or recipient name below to confirm authenticity,
+            review issuance data, and access contribution details in seconds.
+          </p>
+        </div>
+        <form class="search-form" id="searchForm" autocomplete="off">
+          <label class="sr-only" for="searchInput">Search Certificates</label>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search by Certificate ID or Recipient Name"
+            spellcheck="false"
+          />
+          <button class="btn primary" type="submit">Search</button>
+        </form>
+        <p class="hint">Example IDs: ALF-2024-001, ALF-2024-014</p>
+      </section>
+
+      <section class="glass-panel certificate-panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">VERIFICATION RESULTS</p>
+            <h3>Certificate Details</h3>
+          </div>
+          <span class="status-pill" id="statusPill">Awaiting search</span>
+        </div>
+
+        <div class="certificate-grid" id="certificateDetails">
+          <article class="detail">
+            <p class="label">Certificate ID</p>
+            <p class="value" data-field="id">—</p>
+          </article>
+          <article class="detail">
+            <p class="label">Recipient Name</p>
+            <p class="value" data-field="recipient">—</p>
+          </article>
+          <article class="detail">
+            <p class="label">Issue Date</p>
+            <p class="value" data-field="issueDate">—</p>
+          </article>
+          <article class="detail">
+            <p class="label">Verification Status</p>
+            <p class="value" data-field="status">—</p>
+          </article>
+          <article class="detail">
+            <p class="label">Issuing Organization</p>
+            <p class="value" data-field="organization">—</p>
+          </article>
+          <article class="detail">
+            <p class="label">Contribution Focus</p>
+            <p class="value" data-field="contribution">—</p>
+          </article>
+          <article class="detail detail-wide">
+            <p class="label">Additional Metadata</p>
+            <ul class="meta-list" id="metaList">
+              <li>Awaiting selection.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="actions">
+          <button class="btn secondary" type="button" id="viewContribution">
+            View Contribution
+          </button>
+          <button class="btn primary" type="button" id="downloadCertificate">
+            Download Certificate (PDF)
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> ALFOX.AI Verification Network</p>
+      <p class="muted">Secure. Transparent. Enterprise-grade.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
